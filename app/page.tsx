@@ -42,7 +42,6 @@ export default function Home() {
     return (
         <main className="bg-[#080e1d] text-white overflow-hidden">
 
-            {/* HERO */}
 
             <section className="relative min-h-[90vh] flex items-center px-6 md:px-16 lg:px-24 py-20">
 
@@ -121,7 +120,7 @@ export default function Home() {
                         </div>
                     </div>
 
-                    {/* PROFILE PHOTO */}
+
 
                     <div className="flex justify-center lg:justify-end">
                         <div className="relative w-72 h-72 md:w-[400px] md:h-[400px]">
@@ -159,7 +158,7 @@ export default function Home() {
                 </div>
             </section>
 
-            {/* SKILLS */}
+
 
             <section className="px-6 md:px-16 lg:px-24 py-24 border-t border-white/5">
 
@@ -192,7 +191,7 @@ export default function Home() {
                 </div>
             </section>
 
-            {/* PROJECTS */}
+
 
             <section className="px-6 md:px-16 lg:px-24 py-24 bg-[#0b1325]">
 
@@ -253,7 +252,7 @@ export default function Home() {
                 </div>
             </section>
 
-            {/* BLOG */}
+            
 
             <section className="px-6 md:px-16 lg:px-24 py-24">
 
@@ -284,7 +283,7 @@ export default function Home() {
                 </div>
             </section>
 
-            {/* CONTACT CTA */}
+
 
             <section className="px-6 md:px-16 lg:px-24 py-24">
 
